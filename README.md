@@ -22,4 +22,5 @@ Os outros arquivos (`latest.yml` e `.blockmap`) são usados pela atualização a
 ## Dúvidas
 
 Fale com o responsável pelo sistema da Edercar Mecânica.
-migueledercar@gmail.com
+
+Contato: migueledercar@gmail.com
