@@ -2,6 +2,8 @@
 
 Programa para Windows da **Edercar Mecânica**. Fica instalado no computador e **se atualiza sozinho** a cada versão nova.
 
+[![Última versão](https://img.shields.io/github/v/release/uaitte/edercar-atualizacoes?label=%C3%BAltima%20vers%C3%A3o&cacheSeconds=300)](https://github.com/uaitte/edercar-atualizacoes/releases/latest)
+
 ---
 
 ## Instalação
